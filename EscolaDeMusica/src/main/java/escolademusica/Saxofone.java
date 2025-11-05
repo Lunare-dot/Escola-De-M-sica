@@ -17,7 +17,7 @@ public class Saxofone extends InstrumentoAbstrato{
     @Override
     public void afinar(){
         super.afinar();
-        System.out.println("Afinando o saxofone");
+        System.out.println("Ajustando o comprimento do tubo e a embocadura.");
     }
     
     @Override

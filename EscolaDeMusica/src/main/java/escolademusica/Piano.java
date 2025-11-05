@@ -10,14 +10,14 @@ public class Piano extends InstrumentoAbstrato{
     
     @Override
     public void tocar(){
-        System.out.println("Tocando o intrumento " + getNome() + " com " + numeroDeTeclas + "teclas");
+        System.out.println("Tocando o intrumento " + getNome() + " com " + numeroDeTeclas + " teclas");
         System.out.println("PlimPlimPlom\nPlimPlimPlom\nPlimPlom");
     }
     
     @Override
     public void afinar(){
         super.afinar();
-        System.out.println("Afinando o piano");
+        System.out.println("Ajustando a tensão das cordas.");
     }
     
     @Override
